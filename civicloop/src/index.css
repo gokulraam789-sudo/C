@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-family: 'Arimo', Arial, sans-serif; color: #1f2937; }
+  body { background: #f4f5f7; margin: 0; }
+  h1, h2, h3, h4 { font-family: 'Tinos', Georgia, serif; color: #0f2556; }
+  :focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 min-h-[44px] px-4 rounded border text-sm font-bold transition-colors disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply bg-navy text-white border-navy hover:bg-navy-700; }
+  .btn-secondary { @apply bg-white text-navy border-gray-300 hover:bg-gray-50; }
+  .btn-danger { @apply bg-white text-red-700 border-red-300 hover:bg-red-50; }
+  .btn-success { @apply bg-green-700 text-white border-green-700 hover:bg-green-800; }
+  .input { @apply block w-full min-h-[44px] px-3 py-2 rounded border border-gray-300 bg-white text-sm placeholder-gray-400; }
+  .label { @apply block text-sm font-bold text-gray-700 mb-1; }
+  .card { @apply bg-white border border-gray-200 rounded-md; }
+  .th { @apply text-left text-xs font-bold text-gray-600 px-3 py-2 bg-gray-50 border-b border-gray-200 whitespace-nowrap; }
+  .td { @apply px-3 py-3 text-sm border-b border-gray-100 align-top; }
+}
+
+.leaflet-container { font-family: inherit; z-index: 0; }
+.leaflet-container img { max-width: none !important; }
+.cl-pin { width: 28px; height: 28px; background: #14306b; border: 3px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); }
+.cl-pin::after { content: ''; display: block; width: 8px; height: 8px; background: #fff; border-radius: 50%; margin: 7px; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
