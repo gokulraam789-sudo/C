@@ -368,7 +368,7 @@ Open the local development URL displayed in the terminal to access CivicLoop.
 
 ### Project Links
 
-- **GitHub Repository:** [https://github.com/gokulraamsj/CivicLoop](https://github.com/gokulraamsj/CivicLoop)\
+- **GitHub Repository:** [https://github.com/gokulraam789-sudo/C](https://github.com/gokulraam789-sudo/C)\
 - **Prototype:** [https://civicloop-smoky.vercel.app](https://civicloop-smoky.vercel.app)
 
 ---
