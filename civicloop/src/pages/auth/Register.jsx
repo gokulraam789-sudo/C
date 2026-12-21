@@ -19,7 +19,7 @@ export default function Register() {
     catch (e) { setError(e.message); }
   };
   return (
-    <AuthLayout title="Create a citizen account" subtitle="Report civic issues in Chennai and follow them until they are fixed.">
+    <AuthLayout title="Create a citizen account" subtitle="Report civic issues and follow them until they are fixed.">
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-4" noValidate>
         {error && <Alert tone="error">{error}</Alert>}
         <Field label="Full name" htmlFor="name" error={errors.name?.message}>

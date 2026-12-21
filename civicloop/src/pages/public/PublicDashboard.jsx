@@ -9,7 +9,7 @@ export default function PublicDashboard() {
   const q = useApi(() => api.getPublicStats());
   return (
     <>
-      <PageHeader title="Chennai civic accountability" subtitle="Live statistics on reported issues and how quickly departments resolve them. No personal information is shown." crumbs={[{ label: 'Public dashboard' }]}
+      <PageHeader title="Civic accountability" subtitle="Live statistics on reported issues and how quickly departments resolve them. No personal information is shown." crumbs={[{ label: 'Public dashboard' }]}
         actions={<Link to="/public/map" className="btn btn-secondary">Open public map</Link>} />
       <Async q={q}>{(s) => (
         <div className="space-y-5">

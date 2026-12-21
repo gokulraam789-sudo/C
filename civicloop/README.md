@@ -1,6 +1,6 @@
 # CivicLoop
 
-Civic issue reporting and public accountability for Chennai, Tamil Nadu.
+Civic issue reporting and public accountability.
 Citizens report problems, departments fix them with photo evidence, citizens verify the fix, and anyone can watch the numbers.
 
 > **Current status: Phase 1 of 7 (frontend only).** The app runs entirely on a demo data layer stored in your browser.

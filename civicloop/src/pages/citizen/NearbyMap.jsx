@@ -21,7 +21,7 @@ export default function NearbyMap() {
   function locate() {
     setMsg('');
     if (!navigator.geolocation) return setMsg('Location is not available on this device.');
-    navigator.geolocation.getCurrentPosition((p) => setPos([p.coords.latitude, p.coords.longitude]), () => setMsg('Could not get your location. Showing all of Chennai.'), { enableHighAccuracy: true, timeout: 12000 });
+    navigator.geolocation.getCurrentPosition((p) => setPos([p.coords.latitude, p.coords.longitude]), () => setMsg('Could not get your location.'), { enableHighAccuracy: true, timeout: 12000 });
   }
   useEffect(() => { if (msg) { const t = setTimeout(() => setMsg(''), 6000); return () => clearTimeout(t); } return undefined; }, [msg]);
   async function support(id) { try { await api.supportComplaint(id, user.id); setNote(`Your support was added to ${id}.`); } catch (e) { setNote(e.message); } }
@@ -39,7 +39,7 @@ const list = (q.data || []).filter((c) => c.status !== 'Resolved'); // resolved 
       {msg && <div className="mb-3"><Alert tone="warn">{msg}</Alert></div>}
       {note && <div className="mb-3"><Alert tone="info">{note}</Alert></div>}
       <Card><IssueMap complaints={list} departments={depts.data || []} center={center} zoom={pos ? 14 : 11} userPos={pos} renderPopup={popup} /></Card>
-      <Card title={pos ? `Closest issues (${list.length})` : `All issues in Chennai (${list.length})`} className="mt-4" pad={false}>
+      <Card title={pos ? `Closest issues (${list.length})` : `All issues (${list.length})`} className="mt-4" pad={false}>
         <ul className="divide-y divide-gray-100">
           {list.slice(0, 15).map((c) => (
             <li key={c.id} className="flex flex-wrap items-center justify-between gap-2 p-3">

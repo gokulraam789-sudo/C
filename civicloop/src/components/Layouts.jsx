@@ -180,7 +180,7 @@ export function PublicLayout() {
         </div>
       </header>
       <main id="main" className="mx-auto max-w-6xl p-4 md:p-6"><Outlet /></main>
-      <footer className="mx-auto max-w-6xl px-4 pb-8 text-xs text-gray-500">CivicLoop is an independent civic accountability platform for Chennai. Only anonymised, public-safe data is shown here.</footer>
+      <footer className="mx-auto max-w-6xl px-4 pb-8 text-xs text-gray-500">CivicLoop is an independent civic accountability platform. Only anonymised, public-safe data is shown here.</footer>
     </div>
   );
 }

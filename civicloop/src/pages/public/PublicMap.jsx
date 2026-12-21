@@ -8,7 +8,7 @@ export default function PublicMap() {
   const depts = useApi(() => api.getDepartments());
   return (
     <>
-      <PageHeader title="Public civic map" subtitle="Every reported issue in Chennai, coloured by status. Reporter details and photos are never shown." crumbs={[{ label: 'Public dashboard', to: '/public' }, { label: 'Civic map' }]} />
+      <PageHeader title="Public civic map" subtitle="Every reported issue, coloured by status. Reporter details and photos are never shown." crumbs={[{ label: 'Public dashboard', to: '/public' }, { label: 'Civic map' }]} />
       <Card><Async q={q}>{(list) => <IssueMap complaints={list} departments={depts.data || []} height={540} />}</Async></Card>
     </>
   );

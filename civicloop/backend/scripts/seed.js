@@ -1,4 +1,4 @@
-// Loads the Chennai demo data into your Supabase project.
+// Loads the demo data into your Supabase project.
 // Safe to run again and again: accounts are looked up by email, rows are updated in place.
 //
 // Run from the "backend" folder:   npm run seed
