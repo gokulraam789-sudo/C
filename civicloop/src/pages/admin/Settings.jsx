@@ -27,10 +27,6 @@ export default function Settings() {
             </form>
           </Card>
         )}</Async>
-        <Card title="Demo data">
-          <p className="mb-3 text-sm text-gray-700">Phase 1 stores everything in your browser. Reset to restore the original demo complaints and accounts.</p>
-          <button className="btn btn-danger" onClick={() => { if (window.confirm('Reset all demo data? Your changes will be lost.')) { api.resetDemo(); setForm(null); } }}>Reset demo data</button>
-        </Card>
       </div>
     </>
   );
