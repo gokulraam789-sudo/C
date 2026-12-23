@@ -2,6 +2,8 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import { PublicLayout, RequireRole } from './components/Layouts';
 import { useAuth } from './context/AuthContext';
 import { homePath } from './utils/helpers';
+import InstallPrompt from './components/InstallPrompt';
+import OfflineBanner from './components/OfflineBanner';
 
 import Login from './pages/auth/Login';
 import Register from './pages/auth/Register';
@@ -45,6 +47,9 @@ function NotFound() {
 
 export default function App() {
   return (
+    <>
+    <OfflineBanner />
+    <InstallPrompt />
     <Routes>
       <Route path="/" element={<Home />} />
       {/* Authentication */}
@@ -89,5 +94,6 @@ export default function App() {
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
+    </>
   );
 }

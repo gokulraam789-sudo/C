@@ -7,6 +7,7 @@ import '@fontsource/arimo/400.css';
 import '@fontsource/arimo/700.css';
 import 'leaflet/dist/leaflet.css';
 import './index.css';
+import './pwa-updates';
 import App from './App';
 import { AuthProvider } from './context/AuthContext';
 
